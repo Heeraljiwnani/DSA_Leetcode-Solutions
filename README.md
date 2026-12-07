@@ -219,6 +219,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0089-gray-code](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
@@ -239,6 +240,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0070-climbing-stairs](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -325,6 +327,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0101-symmetric-tree) |
@@ -334,6 +337,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0101-symmetric-tree) |
@@ -342,6 +346,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 ## Geometry
 |  |
