@@ -34,6 +34,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
+| [0999-available-captures-for-rook](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0999-available-captures-for-rook) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -78,6 +79,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0999-available-captures-for-rook](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0999-available-captures-for-rook) |
 | [1901-find-a-peak-element-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
 |  |
@@ -87,6 +89,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0059-spiral-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0068-text-justification) |
+| [0999-available-captures-for-rook](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0999-available-captures-for-rook) |
 ## Binary Search
 |  |
 | ------- |
