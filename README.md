@@ -33,6 +33,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0198-house-robber](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -255,6 +256,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0131-palindrome-partitioning](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0198-house-robber) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 ## Quicksort
 |  |
 | ------- |
