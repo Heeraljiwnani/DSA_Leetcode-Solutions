@@ -156,6 +156,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0084-largest-rectangle-in-histogram](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -330,6 +331,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
+| [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Trie
 |  |
 | ------- |
@@ -406,8 +408,13 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
