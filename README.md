@@ -41,6 +41,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [1539-kth-missing-positive-number](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1901-find-a-peak-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Two Pointers
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | ------- |
 | [0055-jump-game](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0055-jump-game) |
 | [1903-largest-odd-number-in-string](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## String Matching
 |  |
 | ------- |
@@ -198,6 +200,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0451-sort-characters-by-frequency](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Sorting
 |  |
 | ------- |
@@ -282,6 +285,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0090-subsets-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
