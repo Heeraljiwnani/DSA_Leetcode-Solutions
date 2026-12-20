@@ -44,6 +44,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3665-twisted-mirror-path-count](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Two Pointers
 |  |
@@ -87,6 +88,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0999-available-captures-for-rook](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0999-available-captures-for-rook) |
 | [1901-find-a-peak-element-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1901-find-a-peak-element-ii) |
+| [3665-twisted-mirror-path-count](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 ## Simulation
 |  |
 | ------- |
@@ -279,6 +281,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0139-word-break](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
+| [3665-twisted-mirror-path-count](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 ## Quicksort
 |  |
 | ------- |
