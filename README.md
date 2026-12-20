@@ -40,6 +40,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1901-find-a-peak-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -418,6 +420,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0084-largest-rectangle-in-histogram](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
+| [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
