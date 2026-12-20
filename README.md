@@ -43,6 +43,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [2104-sum-of-subarray-ranges](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -128,6 +129,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## String
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [1021-remove-outermost-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Stack
 |  |
 | ------- |
@@ -291,6 +294,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0187-repeated-dna-sequences](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -331,6 +335,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -378,6 +383,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -438,4 +444,12 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0901-online-stock-span) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Segment Tree
+|  |
+| ------- |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 <!---LeetCode Topics End-->
