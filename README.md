@@ -46,6 +46,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3665-twisted-mirror-path-count](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [1539-kth-missing-positive-number](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1901-find-a-peak-element-ii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
 |  |
 | ------- |
@@ -211,6 +213,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
 | ------- |
@@ -311,10 +314,12 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -458,4 +463,8 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
