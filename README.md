@@ -36,6 +36,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0665-non-decreasing-array](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0665-non-decreasing-array) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0999-available-captures-for-rook](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0999-available-captures-for-rook) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
