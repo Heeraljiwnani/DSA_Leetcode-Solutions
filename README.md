@@ -22,6 +22,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0068-text-justification](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0090-subsets-ii) |
@@ -84,6 +85,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0063-unique-paths-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
@@ -148,6 +150,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0068-text-justification](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
@@ -251,6 +254,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0047-permutations-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0093-restore-ip-addresses) |
@@ -335,6 +339,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0100-same-tree) |
