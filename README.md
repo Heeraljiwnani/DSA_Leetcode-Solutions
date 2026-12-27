@@ -354,6 +354,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0110-balanced-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0655-print-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0655-print-binary-tree) |
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
@@ -369,6 +370,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0655-print-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0655-print-binary-tree) |
 | [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -410,6 +412,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0655-print-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0655-print-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -431,6 +434,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0655-print-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0655-print-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
