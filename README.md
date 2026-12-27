@@ -191,6 +191,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0055-jump-game) |
+| [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 | [1903-largest-odd-number-in-string](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -354,6 +355,7 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0676-implement-magic-dictionary](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0676-implement-magic-dictionary) |
 | [0687-longest-univalue-path](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
+| [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -366,12 +368,14 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 ## Design
 |  |
 | ------- |
@@ -494,4 +498,8 @@ A collection of my LeetCode solutions written in C++, focused on improving probl
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+## Graph Theory
+|  |
+| ------- |
+| [0765-couples-holding-hands](https://github.com/Heeraljiwnani/DSA_Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 <!---LeetCode Topics End-->
